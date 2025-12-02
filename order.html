@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Jaket - NordJacket Store</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-order">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">NordJacket</div>
+            <nav class="nav-links">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#about">Tentang</a>
+                <a href="index.html#collections">Koleksi</a>
+                <a href="login.html" id="nav-login-link">Login</a>
+                <a href="order.html" id="nav-order-link">Order</a>
+                <a href="#" id="nav-logout-link">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ORDER PAGE HEADER -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Form Order Jaket</h1>
+            <p>Lengkapi data di bawah ini untuk melakukan pemesanan jaket NordJacket.</p>
+
+            <!-- STEP INDICATOR -->
+            <div class="order-steps">
+                <div class="order-step active">
+                    <span class="step-number">1</span>
+                    <span class="step-label">Data Pemesan</span>
+                </div>
+                <div class="order-step active">
+                    <span class="step-number">2</span>
+                    <span class="step-label">Detail Pesanan</span>
+                </div>
+                <div class="order-step">
+                    <span class="step-number">3</span>
+                    <span class="step-label">Konfirmasi</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ORDER CONTENT -->
+    <section class="order-wrapper">
+        <div class="container order-layout">
+
+            <!-- FORM ORDER -->
+            <main class="order-main">
+                <div class="card">
+                    <h2>Data Pemesan</h2>
+                    <p class="card-subtitle">
+                        Data ini digunakan untuk pengiriman dan konfirmasi pesanan.
+                    </p>
+
+                    <form action="order-success.html" method="get" class="order-form">
+                        <!-- BARIS 1: NAMA & EMAIL -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="nama">Nama Lengkap</label>
+                                <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="nama@email.com" required />
+                            </div>
+                        </div>
+
+                        <!-- BARIS 2: TELEPON & KOTA -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="telepon">No. WhatsApp / Telepon</label>
+                                <input type="tel" id="telepon" name="telepon" placeholder="08xxxxxxxxxx" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="kota">Kota / Kabupaten</label>
+                                <input type="text" id="kota" name="kota" placeholder="Contoh: Jakarta Selatan" required />
+                            </div>
+                        </div>
+
+                        <!-- ALAMAT DETAIL -->
+                        <div class="form-group">
+                            <label for="alamat">Alamat Lengkap</label>
+                            <textarea id="alamat" name="alamat" rows="3" placeholder="Tulis alamat lengkap beserta kecamatan & kode pos" required></textarea>
+                        </div>
+
+                        <hr class="form-divider" />
+
+                        <h2>Detail Pesanan</h2>
+                        <p class="card-subtitle">
+                            Pilih model jaket, ukuran, dan jumlah yang ingin dipesan.
+                        </p>
+
+                        <!-- PRODUK & SIZE -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="produk">Pilih Model Jaket</label>
+                                <select id="produk" name="produk" required>
+                                    <option value="">-- Pilih model --</option>
+                                    <option>Bomber Black</option>
+                                    <option>Hoodie Beige</option>
+                                    <option>Parka Olive</option>
+                                    <option>Denim Classic</option>
+                                    <option>Leather Brown</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="size">Ukuran</label>
+                                <select id="size" name="size" required>
+                                    <option value="">-- Pilih size --</option>
+                                    <option>S</option>
+                                    <option>M</option>
+                                    <option>L</option>
+                                    <option>XL</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- JUMLAH & WARNA -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="jumlah">Jumlah</label>
+                                <input type="number" id="jumlah" name="jumlah" min="1" value="1" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="warna">Catatan Warna (opsional)</label>
+                                <input type="text" id="warna" name="warna" placeholder="Misal: hitam, navy, dll." />
+                            </div>
+                        </div>
+
+                        <!-- PENGIRIMAN -->
+                        <div class="form-group">
+                            <label>Metode Pengiriman</label>
+                            <div class="radio-group">
+                                <label><input type="radio" name="pengiriman" value="reguler" checked /> Reguler</label>
+                                <label><input type="radio" name="pengiriman" value="express" /> Express</label>
+                            </div>
+                        </div>
+
+                        <!-- PEMBAYARAN -->
+                        <div class="form-group">
+                            <label>Metode Pembayaran</label>
+                            <div class="radio-group">
+                                <label><input type="radio" name="pembayaran" value="transfer" checked /> Transfer Bank</label>
+                                <label><input type="radio" name="pembayaran" value="ewallet" /> E-Wallet</label>
+                                <label><input type="radio" name="pembayaran" value="cod" /> COD (jika tersedia)</label>
+                            </div>
+                        </div>
+
+                        <!-- CATATAN TAMBAHAN -->
+                        <div class="form-group">
+                            <label for="catatan">Catatan Tambahan (opsional)</label>
+                            <textarea id="catatan" name="catatan" rows="3" placeholder="Tulis permintaan khusus jika ada (misal: pengiriman sore, packing extra, dll.)"></textarea>
+                        </div>
+
+                        <!-- TOMBOL SUBMIT -->
+                        <div class="form-actions">
+                            <button type="submit" class="btn-primary">Kirim Pesanan</button>
+                            <a href="index.html#collections" class="btn-ghost">Kembali ke Koleksi</a>
+                        </div>
+                    </form>
+                </div>
+            </main>
+
+            <!-- SIDEBAR: RINGKASAN ORDER / INFO -->
+            <aside class="order-sidebar">
+                <div class="card summary-card">
+                    <h3>Ringkasan Simulasi Pesanan</h3>
+                    <p class="card-subtitle">
+                        Angka di bawah ini hanya contoh tampilan ringkasan order.
+                    </p>
+
+                    <div class="summary-item">
+                        <div>
+                            <strong>Bomber Black</strong>
+                            <span class="summary-meta">Size L • 1 pcs</span>
+                        </div>
+                        <span class="summary-price">Rp 429.000</span>
+                    </div>
+
+                    <div class="summary-item">
+                        <div>
+                            <strong>Hoodie Beige</strong>
+                            <span class="summary-meta">Size M • 1 pcs</span>
+                        </div>
+                        <span class="summary-price">Rp 379.000</span>
+                    </div>
+
+                    <hr class="summary-divider" />
+
+                    <div class="summary-row">
+                        <span>Subtotal (contoh)</span>
+                        <span>Rp 808.000</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Estimasi Ongkir</span>
+                        <span>Rp 20.000</span>
+                    </div>
+
+                    <div class="summary-row summary-total">
+                        <span>Estimasi Total</span>
+                        <span>Rp 828.000</span>
+                    </div>
+
+                    <p class="order-note">
+                        * Pada sistem nyata, ringkasan ini akan otomatis mengikuti pilihan model,
+                        jumlah, dan lokasi pengiriman.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Catatan Penting</h3>
+                    <ul class="order-info-list">
+                        <li>Pastikan nomor WhatsApp aktif untuk menerima konfirmasi.</li>
+                        <li>Alamat lengkap membantu kurir mengantar tanpa tersasar.</li>
+                        <li>Halaman ini dibuat khusus sebagai contoh/portfolio, bukan toko aktif.</li>
+                    </ul>
+                </div>
+            </aside>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-copy">© 2025 NordJacket Store</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

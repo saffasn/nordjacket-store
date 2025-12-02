@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Pembeli - NordJacket Store</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-login">
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">NordJacket</div>
+            <nav class="nav-links">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#about">Tentang</a>
+                <a href="index.html#collections">Koleksi</a>
+                <a href="login.html" id="nav-login-link">Login</a>
+                <a href="order.html" id="nav-order-link">Order</a>
+                <a href="#" id="nav-logout-link">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- LOGIN CONTENT -->
+    <section class="login-wrapper">
+        <div class="container">
+            <div class="login-inner card">
+                <h1 class="login-title">Login Pembeli</h1>
+                <p class="login-subtitle">
+                    Silakan login terlebih dahulu sebelum melakukan pemesanan jaket.
+                    Untuk demo ini, kamu bisa isi email &amp; password apa saja.
+                </p>
+
+                <form id="login-form" class="login-form">
+                    <div class="form-group">
+                        <label for="login-email">Email</label>
+                        <input type="email" id="login-email" placeholder="nama@email.com" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" placeholder="Minimal 4 karakter" required />
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">Login &amp; Lanjut ke Order</button>
+                        <a href="index.html#collections" class="btn-ghost">Kembali ke Koleksi</a>
+                    </div>
+                </form>
+
+                <p class="login-note">
+                    * Demo sederhana: tidak ada sistem akun sungguhan. Setelah login, status login
+                    disimpan di browser dengan <code>localStorage</code> sampai kamu menekan tombol <strong>Logout</strong>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-copy">© 2025 NordJacket Store</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

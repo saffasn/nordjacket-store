@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NordJacket Store - Koleksi Jaket Premium</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">NordJacket</div>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">Tentang</a>
+                <a href="#collections">Koleksi</a>
+
+                <!-- link ini diatur via JS -->
+                <a href="login.html" id="nav-login-link">Login</a>
+                <a href="order.html" id="nav-order-link">Order</a>
+                <a href="#" id="nav-logout-link">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="hero-pill">Toko Jaket Online • Simple &amp; Premium</span>
+                <h1>Jaketan Rapi Tanpa Ribet, Siap Dipakai ke Mana Saja.</h1>
+                <p>
+                    NordJacket menghadirkan jaket dengan desain bersih, warna netral, dan bahan nyaman
+                    untuk dipakai ke kampus, kantor, atau sekadar nongkrong. Cukup pilih model, ukuran,
+                    dan kami yang urus sisanya.
+                </p>
+
+                <ul class="hero-points">
+                    <li>✓ Model basic yang mudah dipadukan ke outfit apa pun.</li>
+                    <li>✓ Bahan nyaman, tidak terlalu tebal, cocok untuk iklim Indonesia.</li>
+                    <li>✓ Fokus pada tampilan simple tapi tetap terlihat premium.</li>
+                </ul>
+
+                <div class="hero-actions">
+                    <a class="btn-primary" href="#collections">Lihat Koleksi Jaket</a>
+                    <a
+                        class="btn-ghost js-order-link"
+                        href="login.html"
+                        data-label-logged-out="Login untuk Order"
+                        data-label-logged-in="Lanjut ke Order"
+                    >
+                        Login untuk Order
+                    </a>
+                </div>
+
+                <div class="hero-meta-row">
+                    <div class="hero-meta-box">
+                        <strong>4+ Model</strong>
+                        <span>Koleksi jaket harian</span>
+                    </div>
+                    <div class="hero-meta-box">
+                        <strong>Look Minimalis</strong>
+                        <span>Cocok untuk semua style</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gambar hero -->
+            <div class="hero-image">
+                <div class="hero-image-card">
+                    <!-- pastikan file ini ada di /images -->
+                    <img src="images/NordJacket.jpeg" alt="NordJacket" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT / TENTANG STORE -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-header">
+                <h2 class="section-title">Tentang NordJacket</h2>
+                <p class="section-subtitle">
+                    NordJacket dibuat sebagai contoh toko jaket online dengan tampilan yang bersih,
+                    enak dilihat, dan mudah dipahami. Cocok untuk latihan portfolio web, tugas kuliah,
+                    atau demo sederhana untuk client.
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <article class="about-card">
+                    <h3>Fokus di Jaket Harian</h3>
+                    <p>
+                        Koleksi kami berfokus pada jaket harian yang realistis: bomber, hoodie, parka, denim,
+                        dan leather look. Semua dirancang agar mudah masuk ke style apa pun, dari casual
+                        sampai semi-formal.
+                    </p>
+                </article>
+
+                <article class="about-card">
+                    <h3>Desain Minimalis &amp; Netral</h3>
+                    <p>
+                        Warna-warna calm seperti hitam, beige, olive, denim, dan coklat dipilih supaya
+                        tidak “norak” dan aman dipakai di banyak situasi. Prinsipnya: simple, rapi, tapi
+                        tetap terasa premium.
+                    </p>
+                </article>
+
+                <article class="about-card">
+                    <h3>Belajar dari Tampilan</h3>
+                    <p>
+                        Struktur halaman, kartu produk, dan form order dibuat rapi dengan HTML dan CSS
+                        terpisah. Kamu bisa memodifikasi sendiri, menambah fitur, atau menghubungkannya
+                        ke backend di tahap berikutnya.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- COLLECTIONS -->
+    <section id="collections" class="collections">
+        <div class="container">
+            <h2 class="section-title">Koleksi Jaket</h2>
+            <p class="section-subtitle">
+                Gambar di bawah ini diambil dari folder <code>/images</code>. 
+                Silakan sesuaikan nama file gambar sesuai koleksi jaket kamu.
+            </p>
+
+            <div class="products-grid">
+
+                <!-- PRODUK 1 -->
+                <article class="product-card">
+                    <img src="images/bomber-black.jpeg" alt="Bomber Black" class="product-image" />
+                    <div class="product-body">
+                        <h3>Bomber Black</h3>
+                        <p class="product-meta">Unisex • Streetwear</p>
+                        <p class="product-price">Rp 429.000</p>
+                        <div class="product-actions">
+                            <a
+                                href="login.html"
+                                class="btn-outline js-order-link"
+                                data-label-logged-out="Login untuk Order"
+                                data-label-logged-in="Order Sekarang"
+                            >
+                                Login untuk Order
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PRODUK 2 -->
+                <article class="product-card">
+                    <img src="images/hoodie-beige.jpeg" alt="Hoodie Beige" class="product-image" />
+                    <div class="product-body">
+                        <h3>Hoodie Beige</h3>
+                        <p class="product-meta">Wanita • Cozy Style</p>
+                        <p class="product-price">Rp 379.000</p>
+                        <div class="product-actions">
+                            <a
+                                href="login.html"
+                                class="btn-outline js-order-link"
+                                data-label-logged-out="Login untuk Order"
+                                data-label-logged-in="Order Sekarang"
+                            >
+                                Login untuk Order
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PRODUK 3 -->
+                <article class="product-card">
+                    <img src="images/parka-olive.jpeg" alt="Parka Olive" class="product-image" />
+                    <div class="product-body">
+                        <h3>Parka Olive</h3>
+                        <p class="product-meta">Pria • Waterproof</p>
+                        <p class="product-price">Rp 549.000</p>
+                        <div class="product-actions">
+                            <a
+                                href="login.html"
+                                class="btn-outline js-order-link"
+                                data-label-logged-out="Login untuk Order"
+                                data-label-logged-in="Order Sekarang"
+                            >
+                                Login untuk Order
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PRODUK 4 -->
+                <article class="product-card">
+                    <img src="images/denim-classic.jpeg" alt="Denim Classic" class="product-image" />
+                    <div class="product-body">
+                        <h3>Denim Classic</h3>
+                        <p class="product-meta">Unisex • Casual</p>
+                        <p class="product-price">Rp 459.000</p>
+                        <div class="product-actions">
+                            <a
+                                href="login.html"
+                                class="btn-outline js-order-link"
+                                data-label-logged-out="Login untuk Order"
+                                data-label-logged-in="Order Sekarang"
+                            >
+                                Login untuk Order
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- PRODUK 5 -->
+                <article class="product-card">
+                    <img src="images/leather-brown.jpeg" alt="Leather Brown" class="product-image" />
+                    <div class="product-body">
+                        <h3>Leather Brown</h3>
+                        <p class="product-meta">Pria • Semi-Formal</p>
+                        <p class="product-price">Rp 629.000</p>
+                        <div class="product-actions">
+                            <a
+                                href="login.html"
+                                class="btn-outline js-order-link"
+                                data-label-logged-out="Login untuk Order"
+                                data-label-logged-in="Order Sekarang"
+                            >
+                                Login untuk Order
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-copy">© 2025 NordJacket Store</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
